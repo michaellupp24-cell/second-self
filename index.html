@@ -26,7 +26,7 @@ canvas{display:block;width:100%;height:100%;outline:0;touch-action:none;-webkit-
 <div id="game"><canvas id="unity-canvas" tabindex="-1"></canvas></div>
 <div id="load"><img src="icon-192.png" alt=""><div id="bar"><div id="fill"></div></div><div id="text" role="status">Wird geladen …</div></div>
 <script>
-const v = "?v=202612211500", load = document.getElementById("load"), text = document.getElementById("text");
+const v = "?v=202612211900", load = document.getElementById("load"), text = document.getElementById("text");
 const fail = m => { load.style.display = "flex"; text.textContent = "Das Spiel konnte nicht gestartet werden: " + m; };
 const s = document.createElement("script");
 s.src = "Build/Web.loader.js" + v;
